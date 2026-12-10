@@ -46,5 +46,5 @@ Detailed 3D mechanical modeling, sectional assembly views, and Bill of Materials
 ---
 
 ## Contact
-* **LinkedIn:** [Add your LinkedIn URL]
-* **Email:** [Add your email]
+* **LinkedIn:** www.linkedin.com/in/vytis-grigaliunas-nicolas
+* **Email:** vytisgniciolas@gmail.com
