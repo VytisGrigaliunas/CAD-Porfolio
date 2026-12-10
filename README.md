@@ -16,9 +16,9 @@ This repository showcases a selection of my mechanical design, 3D parametric mod
 | **03** | **Bridge Structural Optimization & Stress Analysis** | Abaqus FEA | Von Mises Stress Optimization |
 | **04** | **Tubular Spaceframe Chassis FEA Study** | Abaqus FEA | Stress & Deflection Evaluation |
 | **05** | **Soap Dispenser Pump Mechanism** | Solid Edge | 3D CAD Modeling & BOM Drafting |
-🧊 **[Browse All Interactive 3D Models (STL Folder)](./STL%20files)**
----
 
+---
+🧊 **[Browse All Interactive 3D Models (STL Folder)](./STL%20files)**
 ## Project Details
 
 ### 01. Shrouded Wind Turbine & Wind Lens Diffuser Design (`SolidWorks`)
