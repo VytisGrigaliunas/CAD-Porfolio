@@ -18,11 +18,12 @@ This repository showcases a selection of my mechanical design, 3D parametric mod
 | **05** | **Soap Dispenser Pump Mechanism** | Solid Edge | 3D CAD Modeling & BOM Drafting |
 
 ---
-🧊 **[Browse All Interactive 3D Models (STL Folder)](./STL%20files)**
+
 ## Project Details
 
 ### 01. Shrouded Wind Turbine & Wind Lens Diffuser Design (`SolidWorks`)
 Parametric modeling, technical drafting, and full assembly of a wind turbine equipped with a wind lens diffuser. Includes detailed component drawings for the diffuser ring, DC motor housing, support tower, and dual rotor designs featuring aerodynamic airfoil transitions (DU 91-W2-250 to SG6043 and NACA 4412).
+🧊 **[Browse Some Interactive 3D Models (STL Folder)](./STL%20files)**
 
 ### 02. BAJA Engine Support Plate Design (`SolidWorks`)
 Manufacturing-ready 2D technical drawing of a steel structural engine mounting plate for a BAJA vehicle (UC3M / RAST). Includes complete dimensioning, mounting hole patterns, material specifications, and linear/angular tolerances.
